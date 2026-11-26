@@ -122,9 +122,6 @@ All routes except `POST /api/auth/login` need `Authorization: Bearer <token>`.
 - Deleting a student, teacher or class also removes the records that depend on it.
 - Admins add teachers and students on their own pages; the Users page is for admins and parents. Everyone can change their own password.
 
-## Deployment
-
-See [DEPLOY.md](DEPLOY.md) for putting the code on GitHub and hosting it (Render for the API, Vercel for the frontend).
 
 ## Troubleshooting
 
