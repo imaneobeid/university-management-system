@@ -5,6 +5,42 @@ timetables and fee records.
 
 **Stack:** React (Vite) + Node.js + Express + MongoDB (Mongoose), JWT authentication, PDFKit for PDFs.
 
+## Live demo
+
+**https://YOUR-LINK.vercel.app**
+
+The backend runs on a free plan and goes to sleep when idle, so the first load can take 30-60 seconds.
+Demo logins are listed [below](#demo-logins-after-npm-run-seeddemo).
+
+## Screenshots
+
+### Admin
+
+**Dashboard**
+![Admin dashboard](screenshots/admin-dashboard.png)
+
+**Timetable** (a different plan every day)
+![Timetable](screenshots/timetable.png)
+
+**Fees** (vouchers turn paid by themselves when a student or parent pays online)
+![Fees](screenshots/fees.png)
+
+### Teacher
+
+**Attendance**
+![Attendance](screenshots/attendance.png)
+
+### Student and parent
+
+**Report card (PDF)**
+![Report card](screenshots/report-card.png)
+
+**Parent dashboard** (two children in different classes)
+![Parent dashboard](screenshots/parent-dashboard.png)
+
+**Online fee payment** (demo card payment)
+![Online payment](screenshots/pay-fees.png)
+
 ## Features
 
 | Role | What they can do |
@@ -122,10 +158,13 @@ All routes except `POST /api/auth/login` need `Authorization: Bearer <token>`.
 - Deleting a student, teacher or class also removes the records that depend on it.
 - Admins add teachers and students on their own pages; the Users page is for admins and parents. Everyone can change their own password.
 
-
 ## Troubleshooting
 
 - **"Could not reach the server" on the login page:** the backend is not running. Start it with `npm run dev` in `server` and check for errors.
 - **`querySrv ETIMEOUT` with MongoDB Atlas:** a DNS problem on your network. `server/src/db.js` already forces public DNS; if it still fails, switch your system DNS to 8.8.8.8 / 1.1.1.1 or try another network.
 - **Atlas SSL error / connection refused:** allow your IP under Atlas "Network Access".
 - **`Cannot find module`:** run `npm install` in `server` (and `client`) again.
+
+---
+
+Developed by **Iman Obeid** as Project 6: University Management System (React, Node.js + Express, MongoDB).
