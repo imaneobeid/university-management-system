@@ -7,7 +7,7 @@ timetables and fee records.
 
 ## Live demo
 
-**https://YOUR-LINK.vercel.app**
+**https://university-management-system-seven-livid.vercel.app**
 
 The backend runs on a free plan and goes to sleep when idle, so the first load can take 30-60 seconds.
 Demo logins are listed [below](#demo-logins-after-npm-run-seeddemo).
